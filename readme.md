@@ -16,7 +16,7 @@ A TV streaming application for entertainment lovers. Built for smooth playback, 
 
 ---
 
-### [LukaUTE-Lunux-Kernel-And-IDE-For-Kernel)](https://github.com/LukaUte2019/LukaUTE-Lunux-Kernel-And-IDE-For-Kernel)
+### [LukaUTE-Lunux-Kernel-And-IDE-For-Kernel](https://github.com/LukaUte2019/LukaUTE-Lunux-Kernel-And-IDE-For-Kernel)
 LukaUte Kernel (Lunux) a new kernel from scratch supporting C++ like programming language
 
 ---
