@@ -16,13 +16,13 @@ A TV streaming application for entertainment lovers. Built for smooth playback, 
 
 ---
 
-### [LukaUTE-Lunux-Kernel-And-IDE-For-Kernel](https://github.com/LukaUte2019/LukaUTE-Lunux-Kernel-And-IDE-For-Kernel)
+### [LukaUTE Lunux Kernel And IDE For Kernel](https://github.com/LukaUte2019/LukaUTE-Lunux-Kernel-And-IDE-For-Kernel)
 LukaUte Kernel (Lunux) a new kernel from scratch supporting C++ like programming language
 
 ---
 
-### [MyAPI](https://github.com/LukaUte2019/MyAPI)
-A custom API project supporting various integrations and automation. Perfect for learning and experimenting with API design.
+### [LukaUte IDE](https://github.com/LukaUte2019/LukaUteIDE)
+LukaUTE includes a custom graphical IDE built with Python and Tkinter. It is inspired by C++ but does not currently support the complete C++ standard, STL, classes, templates, or all standard C++ syntax.
 
 ---
 
